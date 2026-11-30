@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.13",
+  "version": "0.32.0-beta.14",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.13/Diastema-Setup-0.32.0-beta.13.exe",
-  "sha256": "a50010e7d69e5bb6ce33d7ff9f98b0e0e990b82e8a8ec6582a4857b1c7921fb2",
-  "size": 31150743,
-  "released": "2026-11-24T05:17:31.849Z",
-  "notes": "Diastema 0.32.0-beta.13 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.12\n\n- Patient emails, when Diastema's email service isn't set up right: staff now read \"will be emailed once Diastema's email service is working again (Diastema has been told)\" instead of \"in a few minutes\". Such an email keeps trying for three days instead of one, since the email itself is fine; after that it's marked not sent, with that reason.\n- Patient emails the email service refuses (most often a bad address): staff now read \"the email service refused it (check the email address in the chart)\".\n- These words show on the Email and Resend message, Send me a test, receipts, payment plan emails, statements, treatment plan Send and Settings → Office emails.\n- These answers come from Diastema's service once it has its next update. Until then nothing changes.\n\nBefore you switch\n\nComing from 0.32.0-beta.9 through beta.12: no database update. This change needs no Diastema service update.\n\nComing from 0.32.0-beta.1 through beta.8: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v51\"). It adds the list of office emails sent. Keep that copy.\n\nComing from stable: see the 0.32.0-beta.2 notes. A database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v51\"). Keep that copy.",
-  "signature": "Ok28l1cUM9LQwOmOE9zf7ZG4CAoqjva4RxVE5DhqlfJpOrRBIx8ga2YYQ8rhtskD758gqzkNjcHEatBfLvtwDA==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.14/Diastema-Setup-0.32.0-beta.14.exe",
+  "sha256": "7fb6bac19d0356ba45aad476656877e728823445a08f217d275bb33cb73fcfc6",
+  "size": 31176528,
+  "released": "2026-11-30T17:23:38.084Z",
+  "notes": "Diastema 0.32.0-beta.14 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.13\n\n- New: Settings → Tasks → Procedure tasks (administrators). A rule lists procedure codes (typed, or the office's code groups) and the task to make: its title, notes, who it's for, how many days after the procedure it's due, its priority and its steps. When a procedure with one of a rule's codes is set complete in Open Dental, Diastema makes that task within about 5 minutes, with the patient on it. One task per appointment for a rule, however many of its codes are completed there. Only procedures set complete from the day a rule is turned on count. There are no rules to start, so nothing happens until an administrator adds one.\n- Fixed: a texted follow-up's own comm log line. When Settings → Texting writes no comm log lines for texts sent and Settings → Follow-ups' comm log is on, the line never reached Open Dental (wrong since 0.31.0-beta.1). It now goes through the same queue as a hand-recorded attempt's line.\n- Diastema support can order a rebuild of a practice's synced copy. Nothing changes for an office connected straight to Open Dental.\n- Groundwork for a standby Diastema service: nothing changes until the service turns it on.\n- Many changes for practices on NexHealth and hosted practices. An Open Dental office sees none of them.\n\nNot yet tried in a running Diastema: the Procedure tasks settings page was checked by its tests and the job by a proof against a test Open Dental, not clicked through in a browser.\n\nBefore you switch\n\nComing from 0.32.0-beta.9 through beta.13: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v54\"). Keep that copy. This change needs no Diastema service update.\n\nComing from 0.32.0-beta.1 through beta.8, or from stable: the same, one database update at the first start with a copy saved first (named \"before-v54\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
+  "signature": "0rdwxMvY/Pfvbtl6bXtjEjgL/zLYxlbQVqyJy0cvDAx8XOdWjXr1YCiGokNv6OOh0tJbTpSW/4RLwYLHr170AQ==",
   "linux": {
-    "file": "diastema-0.32.0-beta.13-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.13/diastema-0.32.0-beta.13-linux.tar.gz",
-    "size": 2832518,
-    "sha256": "1f3a6738cd64e03ea54d319ff7437ab8391ee56f81299d5e6287d00b3b77d221",
+    "file": "diastema-0.32.0-beta.14-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.14/diastema-0.32.0-beta.14-linux.tar.gz",
+    "size": 2865085,
+    "sha256": "a0b86c56f78be02ee470aa845cb41aacb3e3682cce002b7f30f06920b7208187",
     "app": {
-      "sha256": "6d77ed1d431d0a49c7d72c5491347cdeecb7be64d942b50d7fd4f48ca5f336f3",
-      "files": 141
+      "sha256": "74146b928fc313d1a9fdfba257e4ad8fa083dba29a45dc540cbe154bbee10f73",
+      "files": 144
     },
-    "signature": "gi2ftgQVoC9NzOTtMvlAOmneIeKfBpiTCRw/YJVMn1U4hJHm1g8pDu7BiKLrOlyFMWHaUw/vtN38wW/+bxPjDw=="
+    "signature": "6Nn+ZS8/5x2Z7TsrkZzv2jbssoArfHfAOLB5BcNKLfmnKhGM+g+1b49W+po6Px3ke5XcnLxsKlfFdCTNuYE5AQ=="
   }
 }
