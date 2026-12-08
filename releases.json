@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.32.0-beta.17",
+      "channel": "beta",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.17/Diastema-Setup-0.32.0-beta.17.exe",
+      "sha256": "4b667b829d914fdcd8a86390fa5662b10b1798c8d67b419dddd338695b2ffb90",
+      "size": 32441280,
+      "released": "2026-12-08T23:50:13.608Z",
+      "notes": "Diastema 0.32.0-beta.17 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.16\n\n- The treatment plan email can be edited and saved again. In Settings → Patient forms → Letters → Treatment plan email, a change (for example turning off \"Spanish is a draft translation\") was refused with \"Not saved: An office draft needs its key (lowercase letters, digits and dashes)\". The draft now saves, and Publish puts the office's version in use.\n\nBefore you switch\n\nComing from 0.32.0-beta.14, beta.15 or beta.16: no database update, and this change needs no Diastema service update.\n\nComing from 0.32.0-beta.9 through beta.13: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v54\"). Keep that copy.\n\nComing from 0.32.0-beta.1 through beta.8, or from stable: the same, one database update at the first start with a copy saved first (named \"before-v54\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
+      "signature": "HBbCZ+Xc3nWMH8i5ug2/ZFetWyTljJExfDwhst2IRepAnHRGJWDSeYJfkuUZWHOIyumkxvDuBxYc5G46j59CDw==",
+      "linux": {
+        "file": "diastema-0.32.0-beta.17-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.17/diastema-0.32.0-beta.17-linux.tar.gz",
+        "size": 2868953,
+        "sha256": "ecba17573e6da767baa8c70f928eadd40774e78247e05ad23e37f0eb90e43fa0",
+        "app": {
+          "sha256": "06f7c03d288d71926f1f1be04bb7c01698ab229774c408d354c19af5bbdaccd3",
+          "files": 144
+        },
+        "signature": "csNGnJ4suxwM09cJwZgRhNBq6OilC9i06/aCHRjnZKdafXEQ/uEgzC6q5zp0WFOQ/0mjzvJnjVWaahssKdmbBw=="
+      }
+    },
+    {
       "version": "0.32.0-beta.16",
       "channel": "beta",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.16/Diastema-Setup-0.32.0-beta.16.exe",
