@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.17",
+  "version": "0.32.0-beta.18",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.17/Diastema-Setup-0.32.0-beta.17.exe",
-  "sha256": "4b667b829d914fdcd8a86390fa5662b10b1798c8d67b419dddd338695b2ffb90",
-  "size": 32441280,
-  "released": "2026-12-08T23:50:13.608Z",
-  "notes": "Diastema 0.32.0-beta.17 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.16\n\n- The treatment plan email can be edited and saved again. In Settings → Patient forms → Letters → Treatment plan email, a change (for example turning off \"Spanish is a draft translation\") was refused with \"Not saved: An office draft needs its key (lowercase letters, digits and dashes)\". The draft now saves, and Publish puts the office's version in use.\n\nBefore you switch\n\nComing from 0.32.0-beta.14, beta.15 or beta.16: no database update, and this change needs no Diastema service update.\n\nComing from 0.32.0-beta.9 through beta.13: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v54\"). Keep that copy.\n\nComing from 0.32.0-beta.1 through beta.8, or from stable: the same, one database update at the first start with a copy saved first (named \"before-v54\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
-  "signature": "HBbCZ+Xc3nWMH8i5ug2/ZFetWyTljJExfDwhst2IRepAnHRGJWDSeYJfkuUZWHOIyumkxvDuBxYc5G46j59CDw==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.18/Diastema-Setup-0.32.0-beta.18.exe",
+  "sha256": "f00fca6e7f81e579316548756197512c7dfbbc6ea2e390914aa0ef92a16df68a",
+  "size": 32443738,
+  "released": "2026-12-09T23:38:05.732Z",
+  "notes": "Diastema 0.32.0-beta.18 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.17\n\n- Treatment plan checks no longer flag a correct plan when the insurance gives a procedure its own maximum. Some plans give an implant (D6010) its own lifetime maximum, or a category such as Ortho its own maximum. Open Dental takes those procedures' insurance from that maximum, not from the yearly one, and the checks now do the same. Before, a plan with an implant could be flagged as counting on more than the yearly maximum left when it didn't.\n- A procedure on today's appointment that was left out of a saved plan but is at the first treatment priority (This Appt) in the chart is no longer listed as \"isn't completed or in this plan\". If the plan was saved before that priority was set and its figures no longer fit, one line says to save the plan again.\n\nBefore you switch\n\nComing from 0.32.0-beta.14 through beta.17: no database update, and this change needs no Diastema service update.\n\nComing from 0.32.0-beta.9 through beta.13: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v54\"). Keep that copy.\n\nComing from 0.32.0-beta.1 through beta.8, or from stable: the same, one database update at the first start with a copy saved first (named \"before-v54\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
+  "signature": "0NpNS2ob6523Aejy4NEkQXFVHzOv14zH4xDJoTAqo+MWbkpHK1lE5Ew+fCWYQDg3+ch4xbakMYUUR5lFY8ibBQ==",
   "linux": {
-    "file": "diastema-0.32.0-beta.17-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.17/diastema-0.32.0-beta.17-linux.tar.gz",
-    "size": 2868953,
-    "sha256": "ecba17573e6da767baa8c70f928eadd40774e78247e05ad23e37f0eb90e43fa0",
+    "file": "diastema-0.32.0-beta.18-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.18/diastema-0.32.0-beta.18-linux.tar.gz",
+    "size": 2870035,
+    "sha256": "abb00a028497c936457e1833c8c9965d0f0949516b759a9359e66ad4d709fa92",
     "app": {
-      "sha256": "06f7c03d288d71926f1f1be04bb7c01698ab229774c408d354c19af5bbdaccd3",
+      "sha256": "6df53b19bface058c970dcb745defc769db5e8843fbaa039ced3c27c5963f468",
       "files": 144
     },
-    "signature": "csNGnJ4suxwM09cJwZgRhNBq6OilC9i06/aCHRjnZKdafXEQ/uEgzC6q5zp0WFOQ/0mjzvJnjVWaahssKdmbBw=="
+    "signature": "68yPfm46sRAL6sWWKtdDeVPNd26p6M7oMGzVz9PNz2JGgWF1Gt4SeBhLZAv1VAWYDn6jQFuxpcGixQ1I6MVlBg=="
   }
 }
