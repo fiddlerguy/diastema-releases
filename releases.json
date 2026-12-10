@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.32.0-beta.20",
+      "channel": "beta",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.20/Diastema-Setup-0.32.0-beta.20.exe",
+      "sha256": "4df2ccefdc068f09e5ea6436edf577403f6b1f86b0fc4c8e1fb22c5d22307e6a",
+      "size": 32451366,
+      "released": "2026-12-10T23:52:22.167Z",
+      "notes": "Diastema 0.32.0-beta.20 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.19\n\n- Treatment plans for patients on a discount (savings) plan now show the discount. Open Dental saves these plans with the discount plan's savings in the column it uses for insurance, and Diastema read it as insurance; for a patient with no insurance it then showed the full fee. Now the savings show as a discount and the patient portion matches Open Dental's.\n- Plan checks no longer count a discount plan's savings as an insurance estimate.\n- A plan already sent keeps what it showed until it is sent again. A plan presented before this update still reads as unchanged when Open Dental's plan hasn't changed.\n\nBefore you switch\n\nComing from 0.32.0-beta.19: a database update runs once at the first start and saves a copy of the database first (in the data folder's backups, named \"before-v56\"). Keep that copy.\n\nComing from any earlier beta or from stable: the same, one database update at the first start with a copy saved first (named \"before-v56\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
+      "signature": "lQR3oRllzR2GAz98/zokZd2R/rsLHFEEdt47XhzgZY5grN0RbPJoPyXFbjKD9CjKyxJznhugX4PwuNd3JVR1BA==",
+      "linux": {
+        "file": "diastema-0.32.0-beta.20-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.20/diastema-0.32.0-beta.20-linux.tar.gz",
+        "size": 2886103,
+        "sha256": "bb3e873a64927d54f080791625c8b5591a1429039bb374411ebb4330dd0832cd",
+        "app": {
+          "sha256": "d9e1eeee6a713b66df476fddce830efbc2fb7bf42cb9c850dc57ec18c53b7252",
+          "files": 144
+        },
+        "signature": "/6Y79KmNF3bpNF4dnir85n8j5QIeVTGF5NoRJU+uBHtvkaRe/ZYGhQu0qGn14iIlKuObLE9EtjYgj8rgkvW9Bw=="
+      }
+    },
+    {
       "version": "0.32.0-beta.19",
       "channel": "beta",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.19/Diastema-Setup-0.32.0-beta.19.exe",
