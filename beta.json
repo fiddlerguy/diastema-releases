@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.21",
+  "version": "0.32.0-beta.22",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.21/Diastema-Setup-0.32.0-beta.21.exe",
-  "sha256": "170a5207117a0686742c173a0bb91e3d71f704a323caffbd290f5402d9a47267",
-  "size": 32452913,
-  "released": "2026-12-11T03:55:24.143Z",
-  "notes": "Diastema 0.32.0-beta.21 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.20\n\nThese are Diastema's half of the security fixes for the Diastema edge (the service behind the office's diastema.app addresses).\n\n- Only messages a staff member sends from Diastema are marked as sent by staff. Online booking codes and staff sign-in codes, by text and by email, now count toward the edge's daily limits and its Pause like other automatic messages. If a booking-code text is refused, the patient gets the code by email instead. Invitations an admin sends still count as sent by staff.\n- Device connections through the office's diastema.app address are closed if they send nothing within 10 seconds, and the secure-connection setup must finish within 10 seconds. The limit of 16 connections per address counts a home's or phone's whole block of IPv6 addresses as one address.\n- Each certificate request now tells the edge which certificate service it is for, so a test edge can refuse requests meant for the real one. Older edges ignore it.\n- Missed calls (older mailbox setup): one message Diastema couldn't open could stop all later missed calls from coming in. That is fixed. While missed calls are turned off, Diastema still empties the mailbox without making tasks. A call that still can't become a task after about 10 minutes is set aside; its number stays in the call log so staff can call back.\n\nBefore you switch\n\nComing from 0.32.0-beta.20: no database update.\n\nComing from any earlier beta or from stable: one database update at the first start, with a copy of the database saved first (in the data folder's backups, named \"before-v56\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
-  "signature": "kvDihtlned64OlLtdxmWDOLTFS7gXIB9RAKRn3aGN/fca0evKr7+BolavvNd2BwnfncO1TBKXszQN+cZErFrCQ==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.22/Diastema-Setup-0.32.0-beta.22.exe",
+  "sha256": "b247f6de675a215e7c19e5e7ef19e09ab3f35dd661165401377c577608c5096d",
+  "size": 32459357,
+  "released": "2026-12-13T02:09:34.341Z",
+  "notes": "Diastema 0.32.0-beta.22 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.21\n\n- Automatic texts and the daily limits. When a text is held because the day's limit was reached (for one phone number, or for the office), Diastema now waits and sends it the next day when texting hours start. Before, it tried again every 10 minutes all day and the text then failed. A text that would be too late by the next day (a missed-call reply, a reminder for an early appointment) is marked as not sent right away, with the reason in plain words.\n\n- Spanish in its final wording. Every piece of Spanish a patient can read was read against its English and corrected where needed: the forms, policies, consents, aftercare and before-visit pages, emails, texts, the booking page, the treatment plan and pay pages. Nothing a patient reads is marked \"draft\" any more, and a Spanish PDF no longer prints \"Draft translation\". No English wording changed. Where the Spanish of a ready-made consent, page or email changed, an office that made it its own is offered \"Newer starter available\"; its published copy keeps its wording until staff take the newer one. The Spanish was reviewed by Diastema, not yet by a fluent reader at your office: have one read the consents, the card-hold policy and the payment authorization.\n\n- Spanish where a patient still saw English. A patient reading Spanish now gets Spanish in the in-office presentation of a treatment plan and its signature step, on the payment cards (\"pago inicial\", \"en su próxima cita\"), in how a card is named (\"terminada en 4444\"), on receipts, on the card form's messages and on printed document headers. Times read \"a la 1:00 p.m.\".\n\n- Spanish boxes for the texts your office types. Settings → Payments (card-hold policy, receipt footer, statement email text) and Settings → Treatment plans and Payment plans (titles and texts of payment choices, financing texts, the insurance note) now have a Spanish box beside each English one. Texts still exactly as Diastema came with them already have Spanish. A text your office changed shows its English to a Spanish reader, as before, until you fill in its Spanish box.\n\n- The payment plan authorization is now version 2, because its Spanish names the card differently. The English words are the same. Nobody who already agreed is asked to agree again.\n\nBefore you switch\n\nComing from 0.32.0-beta.20 or 0.32.0-beta.21: no database update.\n\nComing from any earlier beta or from stable: one database update at the first start, with a copy of the database saved first (in the data folder's backups, named \"before-v56\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
+  "signature": "HYI0tkyOp0scKJn+ooT2Jeov6vrjqKDaKxfY5K8Bp+XpuZNxxe742judR+dF073JAdzDsd8jyhL2Dh9c16OEAQ==",
   "linux": {
-    "file": "diastema-0.32.0-beta.21-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.21/diastema-0.32.0-beta.21-linux.tar.gz",
-    "size": 2887067,
-    "sha256": "8d134a17a777a4a383db1fec33c5908df23e4f0b491989b45e2cecca2e703b7f",
+    "file": "diastema-0.32.0-beta.22-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.22/diastema-0.32.0-beta.22-linux.tar.gz",
+    "size": 2899969,
+    "sha256": "7bfdabe47d8bc8f44de9243d27813b542abab63608e8f63512dff115af3038c4",
     "app": {
-      "sha256": "e9bd04c2b67edea742cd5f6e5f9b307176eb2118fd8e705ba6ba2dac937ac0f1",
-      "files": 144
+      "sha256": "79c0c27889648137eb8c8edc7b37ad15f556c275cd6b08e42b90259ba7d2e73e",
+      "files": 145
     },
-    "signature": "0pzwBVXOQinCW6T+l8qlQOW4jJPDFlSj7T81YI1zwXWKSJMabtBAby5vxVBBIvcp+41zsCMWamyhCIpzwmI0AA=="
+    "signature": "75QyljDoWd//26tSj6W+ZHkxrL0FV0VJFdfPxDsUK1B24NCQq4523H3lfqipB9zsnlq1dfmVZtOpq6HvJ+fpBg=="
   }
 }
