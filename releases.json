@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.32.0-beta.23",
+      "channel": "held",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.23/Diastema-Setup-0.32.0-beta.23.exe",
+      "sha256": "4bcc9a109fa9c9c4334406408e1ebcc6482f8feee0804a83987bfa7797d9a77e",
+      "size": 34979195,
+      "released": "2026-12-17T02:17:34.060Z",
+      "notes": "Test build for the test server only. Adds Insurance payments (off unless switched on) and moves Diastema to Node 24. Also: Send forms picks nothing when nothing is due.",
+      "signature": "BsprE2KvonXaLalMRfgdFOJFo+Scb4o9MoZYoSVnNWCbZF0cmBOKcHFKH0CKciPStrLEyx5QbUcEjKCNZyULCQ==",
+      "linux": {
+        "file": "diastema-0.32.0-beta.23-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.23/diastema-0.32.0-beta.23-linux.tar.gz",
+        "size": 2911685,
+        "sha256": "067fbd0fb9a437baeb392ea1a6843374f885991789ac6ad8698cd705c73bbece",
+        "app": {
+          "sha256": "961f0d7f7739def5e554bc862bd2dae52b01bc213b5284d540f4e9e16b83c98e",
+          "files": 146
+        },
+        "signature": "d0Vu91bGq1CcPbC29jec6XU1Xb92LP7LjtveXbtWqx4OEh5jEMX7kF5SR4JA1K7rgRj3SxD2lLihN60iOhkMBA=="
+      }
+    },
+    {
       "version": "0.32.0-beta.22",
       "channel": "beta",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.22/Diastema-Setup-0.32.0-beta.22.exe",
