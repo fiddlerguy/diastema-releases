@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.24",
+  "version": "0.32.0-beta.25",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.24/Diastema-Setup-0.32.0-beta.24.exe",
-  "sha256": "5fd1f88b1637037f0261cce7413972709e3bffa5630509e611fd2087d165e3d7",
-  "size": 34978040,
-  "released": "2026-12-17T18:58:48.637Z",
-  "notes": "Diastema 0.32.0-beta.24 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.22 (0.32.0-beta.23 was a test build that no office was offered)\n\n- Insurance payments (new). A page for posting insurance payments from the insurance company's payment files into Open Dental, with its own permission (Post insurance payments). It is off for every office: it shows up only after Diastema support turns it on for your office.\n\n- Send forms: when nothing is due, nothing is ticked. Before, the window ticked Update even when the patient's forms were all current. Now it says \"Nothing is due\", shows the health history on file and its date, and asks which forms to send. When something is due, the window still opens ready to send, as before.\n\n- Confirmation texts ask for C only. The text now says \"Please text C to confirm.\" and no longer carries a link (patients opened the link and took it as confirmed without pressing Confirm, and the link made every text longer). The confirmation email keeps its Confirm button. If your office wrote its own wording for the confirmation text, Diastema takes the link out of it at the first start and leaves the rest of your words as they were.\n\n- Payment options: four on one row. In Present mode and on the patient's plan page, four payment option cards now fit side by side on an iPad or a computer, so financing no longer drops to a row of its own. A phone still shows them one under another. A new setting, Settings -> Treatment plans -> Payment options -> Order, puts Pay in advance, payment plans and financing in the order your office wants. It starts in today's order.\n\n- Texting links to other websites. Staff can put a link to another website, such as a financing application, in a text they type to a patient. It is off to start: turn it on in Settings -> Texting -> Other links. Automatic texts (reminders, confirmations) still carry only your office's own links. It needs a newer version of Diastema's service, so until that update reaches your office such links are still refused (the setting says so).\n\n- Diastema now runs on a newer version of Node (24), the engine inside the program. Nothing changes in how you use it.\n\nBefore you switch\n\nFrom any earlier version, beta or stable: one database update at the first start, with a copy of the database saved first (in the data folder's backups, named \"before-v57\"). Keep that copy. Coming from stable, see also the 0.32.0-beta.2 notes.",
-  "signature": "O912Tv+JTChNQXA/l+X0DI4JG7cG6cdSrzk3GuR1tTt61Q3Q9B3Qs4pE8iwuI9XD0SRpWxvWUZrlaNG5tLlfBw==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.25/Diastema-Setup-0.32.0-beta.25.exe",
+  "sha256": "b0d9aae20899bac2868c298000bdc5291894a61f3ee248b7b1f340e6f6c7475a",
+  "size": 34988622,
+  "released": "2026-12-17T21:21:38.735Z",
+  "notes": "Diastema 0.32.0-beta.25 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.24\n\n- Insurance payments: keys for the outside services. Its Settings has a new Outside services part, where a Diastema administrator can enter, test and remove the keys for the AI reader (Fireworks) and for AWS Textract. A key is never shown back once it is saved, and only administrators see these fields. Settings also shows whether the AI reader's key was found.\n\n- Insurance payments: smaller changes. On a new setup, the start date is now 90 days back instead of a fixed date. Undo posting asks you to confirm on the page itself. Times show in your local time. The payment note in Open Dental says \"Posted from Insurance payments\". The switches and the bottom of the page are worded more clearly.\n\nInsurance payments is still off for every office until Diastema support turns it on. Nothing else changes.\n\nBefore you switch\n\nFrom 0.32.0-beta.24: nothing to do. From an earlier version, see the 0.32.0-beta.24 notes.",
+  "signature": "6BYjXqCGIP/owUJatCVIkECsrYAE13Whkyy5dyYyZKvEP2dCUjjDXqBFI2IyxU2dcJ1AW9BjCjxSlRghbtd7Ag==",
   "linux": {
-    "file": "diastema-0.32.0-beta.24-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.24/diastema-0.32.0-beta.24-linux.tar.gz",
-    "size": 2915351,
-    "sha256": "d100e23d1f0236b8ad468d7f44d82ea76c8e1e7108d01ef6e975b3848a774b65",
+    "file": "diastema-0.32.0-beta.25-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.25/diastema-0.32.0-beta.25-linux.tar.gz",
+    "size": 2915633,
+    "sha256": "0fa389c8c51b943185d3870517ee942699ee15b2d5601f7154b3781680d4200a",
     "app": {
-      "sha256": "0061914dc5548cbd6916a9185bd53a1b17f72cbc82c049da0d079088cb372ad1",
+      "sha256": "c3d3d71316bef6294c87bdc89c3ee452192d5e69fdc7d9c4d52dce1b3527ffd8",
       "files": 146
     },
-    "signature": "VD8NQu7GgnA2ZP4HRAICi90qbO2pBhvg42U7NUUhehza1jw0nzggUrbtsCAYh30yuJrqZ1XrWS9iG1NJZ8tLCw=="
+    "signature": "IbFkIqs2++m82pvrNLQULbsGzPLxBvJfXt0CLdLxS8AjxlIRQ1uRSk+SfoOFBVKLBwF0MmYIfKyXAYwHcqbqCg=="
   }
 }
