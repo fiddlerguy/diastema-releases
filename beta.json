@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.29",
+  "version": "0.32.0-beta.30",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.29/Diastema-Setup-0.32.0-beta.29.exe",
-  "sha256": "a875df671fbd275e5c260dd4086b44d3446afe898488c60d073a7c2fc0e8ca70",
-  "size": 35106039,
-  "released": "2026-12-23T18:27:52.389Z",
-  "notes": "Diastema 0.32.0-beta.29 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.28\n\n- Insurance payments: a simpler EOB page. One line at the top says what Post is waiting for. Each procedure has one row, and lines known to be harmless are folded away. Anything held, money taken back and money left out always stay in view. A button puts the EOB beside or below the lines, and each PC remembers the choice. The tick now reads \"Matches the EOB\", the paper check is a button, \"This came with a paper check\", and Post shows the amount: \"Post $X\".\n\n- Insurance payments: second payments. When an EOB prints \"Less Prior Paid Amount\", only the new money is posted. The earlier amount must match what Open Dental already holds on the claim. If it doesn't, the claim's lines wait for you.\n\n- Insurance payments: procedures paid another way. A procedure the payer paid as another code, and X-rays the payer paid together as a full series, are matched to the lines that were billed and held for your tick. When more than one line fits a paid-as code, you pick.\n\n- Insurance payments: safer matching. An EOB line goes only to a procedure with the same code or the same fee. A posting that would come to more than the check is held. Money is taken back only when the EOB prints a negative amount.\n\n- Insurance payments: how the EOB was paid. When an EOB doesn't say how it was paid, it now asks for \"This came with a paper check\" instead of being refused as electronic. An EOB that points to an electronic payment is handled as before.\n\nInsurance payments is still off for every office until Diastema support turns it on. Nothing else changes.\n\nBefore you switch\n\nFrom 0.32.0-beta.24, 0.32.0-beta.25, 0.32.0-beta.26, 0.32.0-beta.27 or 0.32.0-beta.28: nothing to do, no database update. From an earlier version, see the 0.32.0-beta.24 notes.",
-  "signature": "7QUtFF4nbWeGoZ0UKr8SBSYkIRv2o4sKQKLFngy3bD3wlQvZs/QUMnllo/oA2Z6gdUUggZRayphKZ3hBipIeDg==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.30/Diastema-Setup-0.32.0-beta.30.exe",
+  "sha256": "1f417634f68ee33b99df66b6a528215a6b90f2e3ec3e87febfe78341dfa95b37",
+  "size": 35104650,
+  "released": "2026-12-24T17:07:32.968Z",
+  "notes": "Diastema 0.32.0-beta.30 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.29\n\n- Insurance payments: a wider page. The page now uses the whole width beside the menu, so on a wide screen the EOB can sit beside the lines. On smaller screens it looks the same as before.\n\n- Insurance payments: money taken back. When an EOB comes to money taken back overall, it needs your tick before it can post.\n\n- Insurance payments: \"Ready to post\" stays up to date. After you post or undo an EOB, any other EOBs on the same claim are matched to Open Dental again.\n\n- Insurance payments: fixing a write-off. When a write-off was already posted wrong, a Fix button corrects it. The amount is worked out again and checked before anything is changed.\n\n- Insurance payments: no paying twice. Postings and undos now run one after another, and a posting is refused if a line it was going to pay is already paid.\n\nInsurance payments is still off for every office until Diastema support turns it on. Nothing else changes.\n\nBefore you switch\n\nFrom 0.32.0-beta.24, 0.32.0-beta.25, 0.32.0-beta.26, 0.32.0-beta.27, 0.32.0-beta.28 or 0.32.0-beta.29: nothing to do, no database update. From an earlier version, see the 0.32.0-beta.24 notes.",
+  "signature": "yc4ZeGG2zjzSgcEHlfntDHFEo20ecZb9l8v/3aj8CJ22uLEmUmJMqm29qw6P3hky034b1yuBs12pdDRdyzTkCw==",
   "linux": {
-    "file": "diastema-0.32.0-beta.29-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.29/diastema-0.32.0-beta.29-linux.tar.gz",
-    "size": 2919327,
-    "sha256": "e98f7e1a7259fa98fc4a29726bca4075afe5ddf5f269d69dc299d876742ffcd8",
+    "file": "diastema-0.32.0-beta.30-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.30/diastema-0.32.0-beta.30-linux.tar.gz",
+    "size": 2919414,
+    "sha256": "edcb3c2a02df5db21d4bcca87d9a83e49bd3c17f99196b5ec2500ac85c2ef92c",
     "app": {
-      "sha256": "1a191a339eb87c19260288bbfb35726eaa36e2d26604d17cc65021524d5cd643",
+      "sha256": "c0ea22c24871168aa62083301b757fdce7a41941b4e5cafb2b2e3a949cd23e5b",
       "files": 147
     },
-    "signature": "WacvB9QKpiUU6qf9g76cX5Byb+yndqkG5inPAZ8Q5nMqbFMqKXGOAZHt+O34wppTef2WrXGDcNI1ML2LatdYBQ=="
+    "signature": "+R82uhnAP6AP5YFXM8/FqZPx/kFRdj45tK7eNwraXdP7ARehcvYZhDzxwQk8vKZFLwHi+4tNMXxknJV0viHNCg=="
   }
 }
