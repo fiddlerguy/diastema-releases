@@ -1,21 +1,21 @@
 {
-  "version": "0.32.0-beta.30",
+  "version": "0.32.0-beta.31",
   "channel": "beta",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.30/Diastema-Setup-0.32.0-beta.30.exe",
-  "sha256": "1f417634f68ee33b99df66b6a528215a6b90f2e3ec3e87febfe78341dfa95b37",
-  "size": 35104650,
-  "released": "2026-12-24T17:07:32.968Z",
-  "notes": "Diastema 0.32.0-beta.30 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.29\n\n- Insurance payments: a wider page. The page now uses the whole width beside the menu, so on a wide screen the EOB can sit beside the lines. On smaller screens it looks the same as before.\n\n- Insurance payments: money taken back. When an EOB comes to money taken back overall, it needs your tick before it can post.\n\n- Insurance payments: \"Ready to post\" stays up to date. After you post or undo an EOB, any other EOBs on the same claim are matched to Open Dental again.\n\n- Insurance payments: fixing a write-off. When a write-off was already posted wrong, a Fix button corrects it. The amount is worked out again and checked before anything is changed.\n\n- Insurance payments: no paying twice. Postings and undos now run one after another, and a posting is refused if a line it was going to pay is already paid.\n\nInsurance payments is still off for every office until Diastema support turns it on. Nothing else changes.\n\nBefore you switch\n\nFrom 0.32.0-beta.24, 0.32.0-beta.25, 0.32.0-beta.26, 0.32.0-beta.27, 0.32.0-beta.28 or 0.32.0-beta.29: nothing to do, no database update. From an earlier version, see the 0.32.0-beta.24 notes.",
-  "signature": "yc4ZeGG2zjzSgcEHlfntDHFEo20ecZb9l8v/3aj8CJ22uLEmUmJMqm29qw6P3hky034b1yuBs12pdDRdyzTkCw==",
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.31/Diastema-Setup-0.32.0-beta.31.exe",
+  "sha256": "6e8de19dec2d3f2dc3c353324243c81ba6d51eddf16c90e1cb2a195f9b19e7b2",
+  "size": 35111942,
+  "released": "2026-12-28T15:15:53.679Z",
+  "notes": "Diastema 0.32.0-beta.31 (beta)\n\nThis beta is everything Diastema has, in one build: the stable version (through 0.29.10) and every beta since. An office that switches from stable to beta gets it. With Open Dental, the office works the way it does today.\n\nChanged since 0.32.0-beta.30\n\n- Insurance payments: fewer ticks. Sometimes the insurance pays a line under a different code and the EOB shows no billed amount for it. The page no longer asks for your tick on that line when the money is proven: the match is sure, the payment fits the plan's percentage, and the lines add up to the check exactly. Otherwise it still asks.\n\n- Insurance payments: a clearer EOB button. The button on a line says \"Show it on the EOB\" only when the program can outline that row on the scan. When it can't, the button says \"Open the EOB\".\n\nInsurance payments is still off for every office until Diastema support turns it on. Nothing else changes.\n\nBefore you switch\n\nFrom 0.32.0-beta.24, 0.32.0-beta.25, 0.32.0-beta.26, 0.32.0-beta.27, 0.32.0-beta.28, 0.32.0-beta.29 or 0.32.0-beta.30: nothing to do, no database update. From an earlier version, see the 0.32.0-beta.24 notes.",
+  "signature": "7l9X8lHXBxG/StuH37iIcpFsEmdy26tj0GiOqhQsrI9bVt8opeexnFXSGVG+n7Nlx7+QvB2I4pO9+2H/PbSeAg==",
   "linux": {
-    "file": "diastema-0.32.0-beta.30-linux.tar.gz",
-    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.30/diastema-0.32.0-beta.30-linux.tar.gz",
-    "size": 2919414,
-    "sha256": "edcb3c2a02df5db21d4bcca87d9a83e49bd3c17f99196b5ec2500ac85c2ef92c",
+    "file": "diastema-0.32.0-beta.31-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0-beta.31/diastema-0.32.0-beta.31-linux.tar.gz",
+    "size": 2919416,
+    "sha256": "46b36666425924d826edf73a925fae2a64af1b7e544e0ed3071d3a6b8a15292d",
     "app": {
-      "sha256": "c0ea22c24871168aa62083301b757fdce7a41941b4e5cafb2b2e3a949cd23e5b",
+      "sha256": "c1d5ef049ef1feafacbbe6ccc89941706f1d6902dc2b235cb23551d4840971a0",
       "files": 147
     },
-    "signature": "+R82uhnAP6AP5YFXM8/FqZPx/kFRdj45tK7eNwraXdP7ARehcvYZhDzxwQk8vKZFLwHi+4tNMXxknJV0viHNCg=="
+    "signature": "4g2Vfxidsx1ZAOR1RqgEIbTJbzouvBY/zsAlQpxxB72GaYBPwSYCGxP5HHo38tgXiI5VTnBqpLIWdIgzAPzNBQ=="
   }
 }
