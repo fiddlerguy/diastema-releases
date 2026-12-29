@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.33.0-beta.2",
+      "channel": "held",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.2/Diastema-Setup-0.33.0-beta.2.exe",
+      "sha256": "ca1365c3443fe2edff0a73024ffb86d8dfccb0fefdcff6f9d6b9e3c2edcd4236",
+      "size": 35185460,
+      "released": "2026-12-29T18:38:19.503Z",
+      "notes": "Three small fixes to the new staff pages. A test build for od-demo.\n\n- A patient with several sets of forms gets one list, each visit under its own heading, instead of their name two or three times.\n- The payment panel after signing says why when a card can’t be taken yet.\n- More room between the PIN keypad and the Record button.",
+      "signature": "OUdFCWYrtUsl5zhCqrUr9ggnFY4a2jEBd8jDNPOCUGV+fEVcCTrDRgpI3KtWV3r6LF3FB1CvWk+NI7bROOMzAA==",
+      "linux": {
+        "file": "diastema-0.33.0-beta.2-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.2/diastema-0.33.0-beta.2-linux.tar.gz",
+        "size": 3027044,
+        "sha256": "2ab0d74249b7f5f8665448bbb4b6f260f6cd08e4ec3b108b0546b438f544f557",
+        "app": {
+          "sha256": "1aa9c9b73cc717b35600dc68aa1817a1b79fbf3c96352434132fe30d4cffdc85",
+          "files": 159
+        },
+        "signature": "8wukt1VM4XP+vlblf4+gmf1JnTIOfX3Lim51q/FyUS3pY0j+/N+dDF4oQtBnDlxSXZ04pIfikS4Pz4SScT9pAQ=="
+      }
+    },
+    {
       "version": "0.33.0-beta.1",
       "channel": "held",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.1/Diastema-Setup-0.33.0-beta.1.exe",
