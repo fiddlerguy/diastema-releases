@@ -1,10 +1,21 @@
 {
-  "version": "0.29.10",
+  "version": "0.32.0",
   "channel": "stable",
-  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.29.10/Diastema-Setup-0.29.10.exe",
-  "sha256": "478108914d022ba25c55c27d108dd2faf053aa8c9d16fc9de391063b33dfb867",
-  "size": 30943505,
-  "released": "2026-11-17T18:11:04.917Z",
-  "notes": "Present mode: the staff drawer opens without a PIN (leaving Present mode still asks for one); Diastema reopened after the Present mode tab was closed shows the sign-in screen; with only financing shown, a Pay in full card shows beside it.",
-  "signature": "jNzAFP0HRQzESFa8L3F4LS1pQoTSiJQQerO9C4I6QuIJjSNlxCVnoazb9mda8sTT14f0l3LaUrz3vSGxbtoCAw=="
+  "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0/Diastema-Setup-0.32.0.exe",
+  "sha256": "d104630fc032e6a6e31aee23fdb545c23f052e6d4f51d2771a6a03dbd1e7697b",
+  "size": 35108066,
+  "released": "2026-12-29T15:02:48.865Z",
+  "notes": "Diastema keeps its settings safe when the server loses power.\n\n- The settings and connection files are written fully to the disk before they replace the old ones, and a last good copy is kept beside them. If one is ever damaged, Diastema goes back to that copy by itself and starts as usual.\n- Everything else is as in 0.32.0-beta.31.",
+  "signature": "rT6K3G0woJwlToogSJV46BK9xL3kBwU+xn3VyMltvjE4r2KlTGQhWiQRVXj1izNXXn08qpOLY5XWyYwswQqQCQ==",
+  "linux": {
+    "file": "diastema-0.32.0-linux.tar.gz",
+    "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.32.0/diastema-0.32.0-linux.tar.gz",
+    "size": 2919879,
+    "sha256": "ca09c2c3a4c80fa33355acddee3641ddab607a38fba94214ddbc47d03ea73d44",
+    "app": {
+      "sha256": "ab75cd5177e8b9eea1a0157b8305f17679571c2cbd00642190e4bd00694d60c2",
+      "files": 147
+    },
+    "signature": "kJMYBposECm+5Eo55rXR4bc4ixdlTL9rIU5LOehmVsQ8FyPdX4CKAWzQA9a8WyIIpwQvUAZlDv6zM/N6gmB0CQ=="
+  }
 }
