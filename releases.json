@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.33.0-beta.3",
+      "channel": "beta",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.3/Diastema-Setup-0.33.0-beta.3.exe",
+      "sha256": "07e6823c226ff4d54afd15f90e0bf60844d95e49d53e10c3affcde9135ba5d1e",
+      "size": 35187470,
+      "released": "2026-12-29T23:00:26.240Z",
+      "notes": "Simpler staff pages, for the iPad beside the patient and the computer at the front desk.\n\n- Patient page: Next steps and the newest treatment plans first, then tabs. On a computer the account is always beside them.\n- After a patient signs a plan: Staff: continue opens the payment, then the consents.\n- Cash and checks can be recorded wherever a card is taken, and go into Open Dental the same way.\n- Itemized receipts for HSA and FSA patients, printed from the Account card or a payment.\n- Schedule: each visit shows what it still needs, or Ready. Still to do hides the rest. Paperwork, confirmations, consents and online bookings moved here.\n- Follow-ups: a call beside the list, with Save and next. On an iPad, one card per patient.\n- A patient with several sets of forms gets one list, each visit under its own heading.\n- One layout for windows, one name for each button, and a menu that can start from each person's job.\n- GapCheck, Payments, Compliance and Analytics start with what needs attention.",
+      "signature": "kmMeDsz2suaG1OuCKl85EKpXqnojQ/ngpZySU794CBiLBTAfhUhr0JqAV/1+rtE9SwUf1OMacUmcQQ+I+7qACw==",
+      "linux": {
+        "file": "diastema-0.33.0-beta.3-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.3/diastema-0.33.0-beta.3-linux.tar.gz",
+        "size": 3027042,
+        "sha256": "36de10bf859283cf5d4668fa0c41e0fafa3355a4017a84120073ed25cc17c810",
+        "app": {
+          "sha256": "3b0964321c0285da7d884eb2730abe57401fc014b8b8915e0611e0f4f165bc23",
+          "files": 159
+        },
+        "signature": "c3a0Ii8tBqw+lG6/H40gz53lL7LaXZWND5I+XagwlBcIiRF6XBgcR8gHHqkIkiCsblgc2tKjJedXLwE/9BLLDA=="
+      }
+    },
+    {
       "version": "0.33.0-beta.2",
       "channel": "held",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.2/Diastema-Setup-0.33.0-beta.2.exe",
