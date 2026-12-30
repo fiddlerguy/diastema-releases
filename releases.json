@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.33.0-beta.7",
+      "channel": "beta",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.7/Diastema-Setup-0.33.0-beta.7.exe",
+      "sha256": "22638219a2c4a7b6c6ebd4e8a9e3c547846f10f3e1f42eb6e1ce242c46fe197e",
+      "size": 35208669,
+      "released": "2026-12-30T23:30:06.504Z",
+      "notes": "Compliance is simpler.\n\n- Record training: enter one session for the whole team, tick who attended and add a photo of each signed sheet. Texas HB 300 and Emergency action and fire are trainings of their own now, and the office can edit, stop or add trainings.\n- To do has one line per person or thing, each with one button. Checks done together are one round: one page and one task.\n- Settings, Compliance: choose what the office tracks.\n- After this update, the two new trainings show as due in 30 days. If the team has already done them, record those sessions with their own dates.\n- Staff texts can carry links to other websites once Diastema's online service allows it for the office. Link shorteners are still refused.",
+      "signature": "tasnpdSPPC1nzgLbE28inavvza12YNlNUB66T1J9UsOtB3UKy7NZWktjyX5MFI0qxnE6q88Lb9y+KcGf57tjDA==",
+      "linux": {
+        "file": "diastema-0.33.0-beta.7-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.7/diastema-0.33.0-beta.7-linux.tar.gz",
+        "size": 3061985,
+        "sha256": "0a1d3b80ed49ab9f8b6f2268634655dd3dbac99aa4821ffb30b4e8a63b61d2bc",
+        "app": {
+          "sha256": "9a43aab78a1eedf1e08456ac342cd08b3b07f53816d954082d4d87b0bd441a7e",
+          "files": 161
+        },
+        "signature": "zCaNwcjs2YR8+5Fji9zbZjglg0ThtSSO3UKOPQIrpZF6WMFbSFtN2+aA+79xWKFL+B6WPtSTCdENbMTPzw8JDg=="
+      }
+    },
+    {
       "version": "0.33.0-beta.6",
       "channel": "held",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.6/Diastema-Setup-0.33.0-beta.6.exe",
