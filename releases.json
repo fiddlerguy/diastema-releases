@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.33.0-beta.6",
+      "channel": "held",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.6/Diastema-Setup-0.33.0-beta.6.exe",
+      "sha256": "3693a9d4d3b90cf9991235f32398fcf7f358141c8be1c7e812ff9fc2701d5cb9",
+      "size": 35209498,
+      "released": "2026-12-30T19:05:22.530Z",
+      "notes": "A test build for one server: the simpler Compliance.\n- Record training: one session for the whole team, with a photo of each signed sheet. HB 300 and Emergency action and fire are trainings of their own, and each training can be edited, stopped or added.\n- To do has a line per person or thing, with one button. Checks done together are a round: one page and one task.\n- Settings, Compliance: choose what to track.",
+      "signature": "L7qsmqUWqly9wBH2b7R8g2VFU7Sd6ocIF/oARcq+fvQ1q5RZfV9JVlJQ/v87pkN3J3ahNL3tiPxPaoHgSLjuCQ==",
+      "linux": {
+        "file": "diastema-0.33.0-beta.6-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.6/diastema-0.33.0-beta.6-linux.tar.gz",
+        "size": 3061940,
+        "sha256": "0443daf37fcd3ff9324d56f366e15beddea6a4f070293c970478437f9b1a7b0d",
+        "app": {
+          "sha256": "0a54e3df06bb7626e48cab017a32d1c929d40f1b11d5d737212834bf697e4df7",
+          "files": 161
+        },
+        "signature": "5XKUzfDI5ayJXL9indGZfdy6q9UiGPcGQnSUP1TSF84Nzl2MeZ3bXGnowY7XnaUCWiuT2gJU0k0/YPg9tgLpAQ=="
+      }
+    },
+    {
       "version": "0.33.0-beta.5",
       "channel": "beta",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.5/Diastema-Setup-0.33.0-beta.5.exe",
