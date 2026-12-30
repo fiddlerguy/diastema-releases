@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.33.0-beta.4",
+      "channel": "held",
+      "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.4/Diastema-Setup-0.33.0-beta.4.exe",
+      "sha256": "e0d5d3d1006760a1982615d710cd5aedc6d7dc5c6a92ac47d4f70bf77b826d73",
+      "size": 35188056,
+      "released": "2026-12-30T00:19:18.665Z",
+      "notes": "Diastema comes back by itself from a power loss or a damaged file.\n\n- A damaged database goes back to Diastema's own hourly copy. A restore or an update cut short by a power loss is finished, or undone, when the server starts again.\n- After going back to an older copy, or a restore, automatic messages and automatic charges wait until an administrator presses Continue, so nothing is sent or charged twice.\n- Administrators are told when the server's drive is filling up or its clock is wrong. Automatic messages and charges wait while the clock is wrong.\n- The setup page's one-time server code is made again if its file was lost.",
+      "signature": "eUiRFAzMisJgeQDqitU06eGeJPOo27jA5hAyBTDk/98nvpm3g7mL7YUdHa0goZZa3iDWZredIxKZaP86UpZQAg==",
+      "linux": {
+        "file": "diastema-0.33.0-beta.4-linux.tar.gz",
+        "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.4/diastema-0.33.0-beta.4-linux.tar.gz",
+        "size": 3033157,
+        "sha256": "b51d58264206d8a8ca614f1dd86257b7300e4995ffcb6a5b6958473f51840afd",
+        "app": {
+          "sha256": "8c367103195c5509e4aca4864956989972200a484fc9bf6dc2d44ff58e0e6f16",
+          "files": 159
+        },
+        "signature": "QRkuwjj/nevyCMe58gIG0GyWZDtVQPkWt9fd+XlDOiI4M4EbzD1T5AoBhOA+iRT6DtkFyMURS7nCTYPU9D92DQ=="
+      }
+    },
+    {
       "version": "0.33.0-beta.3",
       "channel": "beta",
       "url": "https://github.com/fiddlerguy/diastema-releases/releases/download/v0.33.0-beta.3/Diastema-Setup-0.33.0-beta.3.exe",
